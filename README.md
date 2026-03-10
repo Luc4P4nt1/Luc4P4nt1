@@ -1,16 +1,15 @@
-## Hi there 👋
+## Hey, I'm Luca 👋
 
-<!--
-**Luc4P4nt1/Luc4P4nt1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Management Engineer based in Italy, building at the intersection of AI and business. 
 
-Here are some ideas to get you started:
+I have hands-on experience in Machine Learning from a research project at Politecnico di Milano, <br> business experience as a Brand Specialist at Amazon, <br> and I founded Topnotes: an AI-powered study platform with 500+ active users.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Tech Stack
+Python, SQL, and AWS. <br>
+I'm big on LLMs, RAG architectures, and anything that makes automation actually work in the real world.
+
+#### Now
+Right now I'm a Brand Specialist at Amazon, managing a €50M+ vendor portfolio while also shipping internal AI tools on the side. I also run [Topnotes](https://topnotes.it), an AI-powered study platform I built from scratch that now has 500+ active users.
+
+#### Let's connect
+I'm on [LinkedIn](https://www.linkedin.com/in/luca-panti-628b30232/) or find me at [lucapanti.it](https://lucapanti.it).
